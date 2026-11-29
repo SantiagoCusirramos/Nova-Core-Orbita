@@ -20,6 +20,7 @@ A power failure puts the station at risk. The player must move through the ISS m
 - [Troubleshooting](#troubleshooting)
 - [Team](#team)
 - [Credits and Resources](#credits-and-resources)
+- [Roadmap](ROADMAP.md) (future work, in Spanish)
 
 ---
 
